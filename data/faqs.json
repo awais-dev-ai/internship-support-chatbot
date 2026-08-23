@@ -1,0 +1,50 @@
+[
+    {
+        "question": "What is the internship duration?",
+        "answer": "The internship program runs for 3 months, with a possibility of extension based on performance and project requirements."
+    },
+    {
+        "question": "Is there a stipend?",
+        "answer": "Yes, we offer a competitive stipend. The exact amount depends on your role, experience, and performance during the internship."
+    },
+    {
+        "question": "What are the working hours?",
+        "answer": "Working hours are 9:00 AM to 6:00 PM, Monday to Friday. We offer flexible timing options, but core hours are 11:00 AM to 4:00 PM."
+    },
+    {
+        "question": "What is the leave policy?",
+        "answer": "You get 12 casual leaves per year, plus all national holidays. Prior approval from your mentor is required."
+    },
+    {
+        "question": "What technologies will I work with?",
+        "answer": "You'll work with Python, JavaScript, React, Node.js, Docker, and various cloud platforms like AWS or Azure."
+    },
+    {
+        "question": "Will I get a certificate?",
+        "answer": "Yes, a certificate of completion will be provided upon successful completion of the internship."
+    },
+    {
+        "question": "How do I contact HR?",
+        "answer": "For HR-related queries, please email hr@company.com or reach out to the HR team on Slack."
+    },
+    {
+        "question": "Is there a probation period?",
+        "answer": "The first 2 weeks are considered an orientation and onboarding period, during which you'll receive training and get familiar with the workflow."
+    },
+    {
+        "question": "Can I work remotely?",
+        "answer": "We follow a hybrid model – 3 days in office and 2 days remote each week, subject to project requirements."
+    },
+    {
+        "question": "What is the interview process?",
+        "answer": "The interview process includes an initial screening, a technical assessment, and a final managerial round."
+    },
+    {
+        "question": "When does the internship start?",
+        "answer": "Internships start on the first Monday of every month. We have multiple cohorts throughout the year."
+    },
+    {
+        "question": "Is there a bond agreement?",
+        "answer": "No, we do not enforce any service bonds. You are free to leave after serving the notice period."
+    }
+]
